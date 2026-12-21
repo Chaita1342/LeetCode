@@ -22,7 +22,7 @@ This repository documents my journey of practicing Data Structures and Algorithm
 
 - **Language:** Python 3
 - **Platform:** LeetCode
-- **Tools:** VS Code, Git & GitHub
+
 
 ## 🎯 Goal
 
